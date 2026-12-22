@@ -13,9 +13,9 @@
 
 | 系統 | 檔案 |
 | --- | --- |
-| Mac（Apple 晶片，M1 以後） | `AI Town Plus-版本-arm64.dmg` |
-| Mac（Intel） | `AI Town Plus-版本.dmg`（檔名沒有 arm64） |
-| Windows 10 / 11 | `AI Town Plus Setup 版本.exe` |
+| Mac（Apple 晶片，M1 以後） | `AI.Town.Plus-版本-arm64.dmg` |
+| Mac（Intel） | `AI.Town.Plus-版本.dmg`（檔名沒有 arm64） |
+| Windows 10 / 11 | `AI.Town.Plus.Setup.版本.exe` |
 
 ### Mac 第一次打開
 

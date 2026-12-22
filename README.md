@@ -1,0 +1,70 @@
+# AI Town Plus
+
+一個由 AI 居民組成、會自己生活的像素小鎮。
+居民由你選的 AI 扮演，會自己生活、聊天、聊八卦；小鎮有自己的時間、日夜和天氣。角色、地圖、音樂和音效都可以換成你自己的。
+
+**[完整使用手冊](docs/使用手冊.md)**　·　[English](#english)
+
+## 下載
+
+到右邊的 **[Releases](https://github.com/SiaoXiao/ai-town-plus-releases/releases/latest)** 下載最新版：
+
+| 系統 | 檔案 |
+| --- | --- |
+| Mac（Apple 晶片，M1 以後） | `AI Town Plus-版本-arm64.dmg` |
+| Mac（Intel） | `AI Town Plus-版本.dmg`（檔名沒有 arm64） |
+| Windows 10 / 11 | `AI Town Plus Setup 版本.exe` |
+
+### Mac 第一次打開
+
+App 目前沒有 Apple 開發者簽章，第一次打開時 macOS 會擋下來：
+
+1. 把 AI Town Plus 拖到「應用程式」資料夾
+2. 打開一次，看到「無法打開」時按「完成」
+3. 到「系統設定 → 隱私權與安全性」，往下找到 AI Town Plus，按「強制打開」
+
+之後就能正常打開。
+
+### Windows 第一次打開
+
+如果出現「Windows 已保護您的電腦」，按「其他資訊 → 仍要執行」。
+
+## 讓居民開口說話
+
+居民要接上一個 AI 才會聊天，沒接的話他們只會散步。到 App 的「設定 → AI 與居民 → 新增 AI」：
+
+- **Google Gemini**、**Groq**：有免費額度，到官網申請 API 金鑰貼上即可
+- **Ollama**、**LM Studio**：在自己電腦上跑，完全免費、不用金鑰
+- Claude、OpenAI、DeepSeek、OpenRouter 也都支援
+
+按「測試連線」，看到綠燈就能聊天。金鑰只會加密存在你自己的電腦裡。
+
+## 回報問題、提建議
+
+到 **[Issues](https://github.com/SiaoXiao/ai-town-plus-releases/issues/new/choose)** 選「回報問題」或「功能建議」，照表單填寫。
+App 裡告示牌或「設定 → 資料」的「回報問題」也會帶你到這裡，並自動填好版本和系統。
+
+## 你的資料放在哪
+
+| 系統 | 位置 |
+| --- | --- |
+| Mac | `~/Library/Application Support/AI Town Plus` |
+| Windows | `%APPDATA%\AI Town Plus` |
+
+想清乾淨：App 裡「設定 → 資料 → 刪除所有資料」。
+
+---
+
+## English
+
+A pixel-art town of AI residents who live their own lives. Each resident is played by an AI you choose: they wander, chat and gossip, while the town has its own clock, day and night, and weather. Characters, maps, music and sound effects can all be your own.
+
+**Download:** get the latest installer from **[Releases](https://github.com/SiaoXiao/ai-town-plus-releases/releases/latest)**: `…-arm64.dmg` for Apple silicon Macs, the other `.dmg` for Intel Macs, `Setup ….exe` for Windows 10/11.
+
+**Mac first launch:** the app isn't signed yet. Open it once, then go to System Settings → Privacy & Security and click "Open Anyway".
+A full manual (Traditional Chinese) is in [docs/使用手冊.md](docs/使用手冊.md).
+**Windows first launch:** if SmartScreen appears, click "More info → Run anyway".
+
+**Make residents talk:** Settings → AI 與居民 → 新增 AI. Gemini and Groq have free tiers; Ollama and LM Studio run locally for free. Keys are stored encrypted on your own computer only.
+
+**Report a bug / suggest an idea:** open an **[Issue](https://github.com/SiaoXiao/ai-town-plus-releases/issues/new/choose)**.

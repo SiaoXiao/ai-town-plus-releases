@@ -1,0 +1,58 @@
+name: 回報問題 Bug report
+description: App 出錯、畫面怪怪的、功能不正常
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        謝謝回報！請不要貼上 API 金鑰或任何密碼。
+        Thanks! Please never paste API keys or passwords here.
+  - type: input
+    id: version
+    attributes:
+      label: App 版本 Version
+      description: 告示牌或「設定 → 資料」看得到；從 App 裡按「回報問題」會自動填好
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: 系統 OS
+      placeholder: "macOS 15.2 (arm64) / Windows 11"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 哪個部分 Area
+      options:
+        - 和居民聊天 / AI
+        - 設定
+        - 地圖、佈置
+        - 角色匯入
+        - 音樂、音效
+        - 安裝、打開 App
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 發生了什麼 What happened
+      description: 你看到了什麼？原本期待會怎樣？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎麼重現 Steps to reproduce
+      placeholder: |
+        1. 打開設定
+        2. 點「AI 與居民」
+        3. ...
+  - type: textarea
+    id: shots
+    attributes:
+      label: 截圖或錯誤訊息 Screenshots / error text
+      description: 可以直接把圖片拖進來

@@ -1,4 +1,6 @@
-# AI Town Plus
+<p align="center"><img src="docs/images/icon.png" width="160" alt="AI Town Plus"></p>
+
+<h1 align="center">AI Town Plus</h1>
 
 一個由 AI 居民組成、會自己生活的像素小鎮。
 居民由你選的 AI 扮演，會自己生活、聊天、聊八卦；小鎮有自己的時間、日夜和天氣。角色、地圖、音樂和音效都可以換成你自己的。

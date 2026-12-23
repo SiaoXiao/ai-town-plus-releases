@@ -27,6 +27,8 @@ App 目前沒有 Apple 開發者簽章，第一次打開時 macOS 會擋下來�
 
 之後就能正常打開。
 
+> 如果看到「已損毀，無法打開」，代表你下載的是舊的 1.0.0，請改下載最新版。
+
 ### Windows 第一次打開
 
 如果出現「Windows 已保護您的電腦」，按「其他資訊 → 仍要執行」。
@@ -67,8 +69,9 @@ A pixel-art town of AI residents who live their own lives. Each resident is play
 
 **Mac first launch:** the app isn't signed yet. Open it once, then go to System Settings → Privacy & Security and click "Open Anyway".
 A full manual (Traditional Chinese) is in [docs/使用手冊.md](docs/使用手冊.md).
+If macOS says the app is "damaged", you have the old 1.0.0: download the latest version instead.
 **Windows first launch:** if SmartScreen appears, click "More info → Run anyway".
 
-**Make residents talk:** Settings → AI 與居民 → 新增 AI. Gemini and Groq have free tiers; Ollama and LM Studio run locally for free. Keys are stored encrypted on your own computer only.
+**Make residents talk:** Settings → AI & Residents → ＋ Add AI. Gemini and Groq have free tiers; Ollama and LM Studio run locally for free. Keys are stored encrypted on your own computer only.
 
 **Report a bug / suggest an idea:** open an **[Issue](https://github.com/SiaoXiao/ai-town-plus-releases/issues/new/choose)**.

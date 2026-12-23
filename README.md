@@ -3,7 +3,7 @@
 <h1 align="center">AI Town Plus</h1>
 
 一個由 AI 居民組成、會自己生活的像素小鎮。
-居民由你選的 AI 扮演，會自己生活、聊天、聊八卦；小鎮有自己的時間、日夜和天氣。角色、地圖、音樂和音效都可以換成你自己的。
+居民由你選的 AI 扮演，會自己生活、聊天、聊八卦；小鎮有自己的時間、日夜和天氣。一開始選一個自己的樣子，從家門口出發，把小鎮和家佈置成你喜歡的樣子。內建音樂和音效，也都可以換成你自己的。
 
 **[完整使用手冊](docs/使用手冊.md)**　·　[English](#english)
 
@@ -55,11 +55,13 @@ App 裡告示牌或「設定 → 資料」的「回報問題」也會帶你到�
 
 想清乾淨：App 裡「設定 → 資料 → 刪除所有資料」。
 
+關掉視窗或按「設定 → 離開遊戲」，遊戲會完全關閉，不會在背景執行。公佈欄的提醒只在遊戲開著時會響，重要的事請加到電腦的行事曆。
+
 ---
 
 ## English
 
-A pixel-art town of AI residents who live their own lives. Each resident is played by an AI you choose: they wander, chat and gossip, while the town has its own clock, day and night, and weather. Characters, maps, music and sound effects can all be your own.
+A pixel-art town of AI residents who live their own lives. Each resident is played by an AI you choose: they wander, chat and gossip, while the town has its own clock, day and night, and weather. You pick your own look, start at your front door and decorate the town and your home. Music and sound effects are built in, and can be swapped for your own.
 
 **Download:** get the latest installer from **[Releases](https://github.com/SiaoXiao/ai-town-plus-releases/releases/latest)**: `…-arm64.dmg` for Apple silicon Macs, the other `.dmg` for Intel Macs, `Setup ….exe` for Windows 10/11.
 

@@ -7,6 +7,19 @@
 
 **[完整使用手冊](docs/使用手冊.md)**　·　[English](#english)
 
+<p align="center"><img src="docs/images/town.webp" width="860" alt="居民在小鎮裡散步、聊天"></p>
+
+## 看看小鎮
+
+| | |
+| --- | --- |
+| <img src="docs/images/ai-services.webp" alt="AI 服務列表"><br>**一次接好幾種 AI**<br>Claude、Gemini、OpenAI、Groq、DeepSeek，或在自己電腦跑的 Ollama、LM Studio，綠燈就是接好了。 | <img src="docs/images/ai-assign.webp" alt="居民分配 AI"><br>**每位居民用不同的 AI**<br>讓不同 AI 住在同一個小鎮，看看誰比較健談。也能設定誰會主動找人聊天。 |
+| <img src="docs/images/chat.webp" alt="跟居民聊天"><br>**走過去就能聊天**<br>每位居民記得你們聊過什麼，還會跟你分享鎮上的八卦。 | <img src="docs/images/feed.webp" alt="小鎮動態"><br>**居民之間也會自己聊**<br>「小鎮動態」記下居民之間的每段對話，可以按天數翻看。 |
+| <img src="docs/images/persona.webp" alt="居民個性設定"><br>**幫居民寫個性**<br>職業、背景、說話風格、口頭禪都能改。只想到一句話？按「AI 幫我寫」。 | <img src="docs/images/import.webp" alt="匯入角色"><br>**匯入自己畫的角色**<br>丟一張像素角色圖，馬上預覽走路動畫，取好名字和個性就搬進小鎮。 |
+| <img src="docs/images/decor.webp" alt="佈置模式"><br>**佈置小鎮和自己的家**<br>按 B 進佈置模式，房子、樹、農田、動物，拖到哪裡就放哪裡。 | <img src="docs/images/look.webp" alt="選擇你的樣子"><br>**選一個自己的樣子**<br>第一次進來挑一個，之後點自己的頭像或家裡的鏡子隨時換。 |
+
+> 截圖裡的對話是示範用的，實際內容由你接上的 AI 依照每位居民的個性即時產生。
+
 ## 下載
 
 到右邊的 **[Releases](https://github.com/SiaoXiao/ai-town-plus-releases/releases/latest)** 下載最新版：
@@ -63,7 +76,11 @@ App 裡告示牌或「設定 → 資料」的「回報問題」也會帶你到�
 
 ## English
 
+<p align="center"><img src="docs/images/town.webp" width="860" alt="Residents walking and chatting in town"></p>
+
 A pixel-art town of AI residents who live their own lives. Each resident is played by an AI you choose: they wander, chat and gossip, while the town has its own clock, day and night, and weather. You pick your own look, start at your front door and decorate the town and your home. Music and sound effects are built in, and can be swapped for your own.
+
+**What you can do:** connect several AI services at once (Claude, Gemini, OpenAI, Groq, DeepSeek, or local Ollama and LM Studio) and give each resident a different one; walk up and chat with residents, who remember you and share town gossip; read every conversation residents have with each other in the town feed; write each resident's personality, or let AI draft it from one line; import your own pixel character; decorate the town and your home. Screenshots are above (interface in Traditional Chinese; English and Japanese are built in).
 
 **Download:** get the latest installer from **[Releases](https://github.com/SiaoXiao/ai-town-plus-releases/releases/latest)**: `…-arm64.dmg` for Apple silicon Macs, the other `.dmg` for Intel Macs, `Setup ….exe` for Windows 10/11.
 
